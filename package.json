@@ -1,0 +1,8 @@
+{
+  "name": "buildmedic-playground",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
